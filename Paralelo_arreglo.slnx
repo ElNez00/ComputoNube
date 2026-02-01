@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Paralelo_arreglo/Paralelo_arreglo.vcxproj" Id="5efe72d3-4b78-47c8-b436-041f3ce0a629" />
+</Solution>
